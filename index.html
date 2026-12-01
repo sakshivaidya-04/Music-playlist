@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Music Playlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">
+    <h1>My Music Playlist</h1>
+    <button id="theme-toggle">☀ Light</button>
+  </div>
+
+  <p id="now-playing">Koi gaana nahi baj raha</p>
+
+  <audio id="player" controls></audio>
+
+  <div class="controls">
+    <button id="prev">⏮ Previous</button>
+    <button id="next">Next ⏭</button>
+  </div>
+
+  <div class="volume">
+    <button id="mute">🔊</button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+  </div>
+
+  <form id="add-form">
+    <input type="text" id="song-title" placeholder="Gaane ka naam" required>
+    <input type="text" id="song-file" placeholder="File ka naam (jaise song3.mp3)" required>
+    <button type="submit">Add song</button>
+  </form>
+
+  <ul id="playlist"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
